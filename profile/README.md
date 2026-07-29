@@ -1,6 +1,6 @@
 # 🐱 Lynx Language
 
-Welcome to the **Lynx Language** organization — home of the Lynx programming language and its ecosystem.
+Welcome to the **Lynx Language** organization, home of the Lynx programming language and its ecosystem.
 
 Lynx is a lightweight, cat/lynx themed scripting language designed to be simple, fun, and practical.
 
